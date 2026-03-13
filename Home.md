@@ -35,4 +35,5 @@ This wiki contains documentation, tutorials and samples for Vortigaunt Tool
 
 - Khada (League of Legends Assets)
 
+- Gr2 Files (Granny 3D)
 
