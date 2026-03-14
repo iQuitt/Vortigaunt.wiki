@@ -1,4 +1,4 @@
-LTB (Lithtech Binary File) is contains graphics models such as weapons, characters, maps, and textures referenced for developing games like  F.E.A.R. , Combat Arms, Crossfire and Wolfteam.
+`LTB (Lithtech Binary File) is contains graphics models such as weapons, characters, maps, and textures referenced for developing games like  F.E.A.R. , Combat Arms, Crossfire and Wolfteam.
 
 
 # How To Convert LTB To SMD
@@ -7,7 +7,7 @@ All you have to do is Select Your LTB and Click Run.
 
 
 
-<img width="1280" height="1080" src="https://github.com/user-attachments/assets/ce9c016e-b9c9-4549-a3b0-176faf23d490" />
+<img src="https://github.com/user-attachments/assets/ce9c016e-b9c9-4549-a3b0-176faf23d490" />
 
 
 
