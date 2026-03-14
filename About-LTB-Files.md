@@ -7,7 +7,7 @@ All you have to do is Select Your LTB and Click Run.
 
 
 
-<img width="1440" height="720" alt="image" src="https://github.com/user-attachments/assets/ce9c016e-b9c9-4549-a3b0-176faf23d490" />
+<img width="1280" height="1080" src="https://github.com/user-attachments/assets/ce9c016e-b9c9-4549-a3b0-176faf23d490" />
 
 
 
