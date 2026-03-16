@@ -7,7 +7,7 @@ This wiki contains documentation, tutorials and samples for Vortigaunt Tool
 
 - [About DTX Files](https://github.com/iQuitt/Vortigaunt/wiki/About-DTX-Files)
 
-- About LTB Files
+- [About LTB Files](https://github.com/iQuitt/Vortigaunt/wiki/About-LTB-Files)
 
 - About Lithtech Engine SPR
 
