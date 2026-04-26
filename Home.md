@@ -14,7 +14,7 @@ This wiki contains documentation, tutorials and samples for Vortigaunt Tool
 
 # Archive Files
 
-- PAK Files (Counter Strike Online)
+- [PAK File](https://github.com/iQuitt/Vortigaunt/wiki/PAK-File-(Counter-Strike-Online)) (Counter Strike Online)
 
 - REZ Files 
 
