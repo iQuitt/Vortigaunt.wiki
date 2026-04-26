@@ -5,11 +5,11 @@ This wiki contains documentation, tutorials and samples for Vortigaunt Tool
 
 # Lithtech Engine 
 
-- [About DTX Files](https://github.com/iQuitt/Vortigaunt/wiki/About-DTX-Files)
+- [DTX File](https://github.com/iQuitt/Vortigaunt/wiki/About-DTX-Files) (DEdit Textures)
 
-- [About LTB Files](https://github.com/iQuitt/Vortigaunt/wiki/About-LTB-Files)
+- [LTB File](https://github.com/iQuitt/Vortigaunt/wiki/About-LTB-Files)  (Lithtech Binary)
 
-- About Lithtech Engine SPR
+- [About Lithtech Engine SPR](https://github.com/iQuitt/Vortigaunt/wiki/About-Lithtech-Engine-SPR)
 
 
 # Archive Files
