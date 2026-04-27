@@ -1,6 +1,6 @@
 In the LithTech engine, sprites are 2D visual effects placed within a 3D world. They are commonly used for special effects such as smoke, bullet trails, lens flares, and liquid droplets.
 
-<img width="1394" height="930" alt="image" src="https://github.com/user-attachments/assets/c03bc485-ceb4-4bd5-ac53-477f0f48341a" />
+<img width="1440" height="720" alt="image" src="https://github.com/user-attachments/assets/c03bc485-ceb4-4bd5-ac53-477f0f48341a" />
 
 
 
