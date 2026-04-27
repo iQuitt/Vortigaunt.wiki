@@ -5,7 +5,7 @@ Counter Strike Online is using SNOW Stream Cipher for Encryption, with each sect
 
 Extracting image of CSO PAK Archive
 
-<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/0e1a944a-1c4a-4242-b218-c8735f2e90f4" />
+<img width="1440" height="720" alt="image" src="https://github.com/user-attachments/assets/0e1a944a-1c4a-4242-b218-c8735f2e90f4" />
 
 
 View image of CSO Pak
