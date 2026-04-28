@@ -1,6 +1,8 @@
 Welcome to the Vortigaunt wiki!
 
-This wiki contains documentation, tutorials and samples for Vortigaunt Tool
+This wiki contains documentation, tutorials and samples for Vortigaunt Tool 
+
+The wiki is Work In Progress
 
 
 # Lithtech Engine 
